@@ -4,7 +4,7 @@
 
 Менеджер приложений iPhone и iPad для macOS на Apple Silicon и Intel, а также Windows x64.
 
-[**Скачать последнюю стабильную версию →**](https://github.com/ascps/NStore-Releases/releases/latest)
+[**Скачать последнюю стабильную версию →**](https://nstore.site/#download)
 
 NStore позволяет находить приложения в истории покупок Apple ID и списке с подключённого устройства, сохранять IPA на Mac и восстанавливать приложения по USB. Доступность загрузки зависит от лицензии учётной записи и серверов Apple.
 
@@ -34,7 +34,7 @@ NStore позволяет находить приложения в истори�
 
 ### Windows
 
-[Скачать NStore 0.4.2 для Windows x64 (.zip)](https://github.com/ascps/NStore-Releases/releases/download/v0.4.2/NStore-0.4.2-build25-Windows-x64.zip).
+[Скачать NStore 0.4.3 для Windows x64 (.zip)](https://github.com/ascps/NStore-Releases/releases/download/v0.4.3/NStore-0.4.3-build26-Windows-x64.zip).
 
 Требуется Windows 10 версии 2004 или новее / Windows 11, x64.
 Распакуйте ZIP целиком в отдельную доступную для записи папку `NStore` и запустите
